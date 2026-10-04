@@ -5,7 +5,6 @@ artifacts/
 
 ## Visual Studio / IDE files
 .vs/
-.vscode/
 .idea/
 *.user
 *.suo
@@ -21,8 +20,6 @@ coverage/
 ## Local configuration and secrets
 appsettings.Local.json
 appsettings.*.local.json
-.env
-.env.*
 !.env.example
 
 ## NuGet
@@ -34,3 +31,10 @@ packages/
 .DS_Store
 Thumbs.db
 
+## React frontend
+node_modules/
+.pnpm-store/
+frontend/dist/
+src/BlogManagement.Api/wwwroot/uploads/
+
+config.bat
